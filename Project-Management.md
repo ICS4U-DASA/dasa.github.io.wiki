@@ -16,19 +16,19 @@ Plan:
 Result:
 
 ###Sprint#2
-Plan:
-Result:
+* Plan:
+* Result:
 
 ###Sprint#3
-Plan:
-Result:
+* Plan:
+* Result:
 
 ###Sprint#4
-Plan:
-Result:
+* Plan:
+* Result:
 
 ###Sprint#5
-Plan:
-Result:
+* Plan:
+* Result:
 
 ###Burndown Chart
