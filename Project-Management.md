@@ -7,4 +7,4 @@
 ###Project Management Method
 
 [![Sprint Planning Meeting](https://s14.postimg.org/59svtw5m9/agilestickies.jpg)](https://postimg.org/image/71luosoz1/)
-(We are using sticky notes to brainstorm ideas at our sprint planning meeting, picture credit to [mhoel](https://github.com/markhoel))
+(We are using sticky notes to brainstorm ideas at our sprint planning meeting, picture credit to [@mhoel](https://github.com/markhoel))
