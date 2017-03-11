@@ -11,15 +11,24 @@ We are using [Agile Scrum](https://en.wikipedia.org/wiki/Scrum_(software_develop
 [![Sprint Planning Meeting](https://s14.postimg.org/59svtw5m9/agilestickies.jpg)](https://postimg.org/image/71luosoz1/)
 (We are using sticky notes to brainstorm ideas at our sprint planning meeting, picture credit to [@markhoel](https://github.com/markhoel))
 
-###Sprint#1
+###User Stories
+We brainstormed some ideas on a game designed for children. Since we cannot find any young children during the meeting, we did some research online and pretend us as children in different ages.
+* User Story #1: As I am a 9-year-old, I want a colorful game with a nice surrounding, so it looks pleasant. 
+* User Story #2: As I am a 7-year-old, I want something easy to play and understand, so that I can easily play it.
+* User Story #3: As I am a 10-year-old, I want to play something cool and interactive, so that I will have a lot of fun. 
+
+###Product Backlog
+
+###Sprint Backlog
+####Sprint#1
 Plan:
 Result:
 
-###Sprint#2
+####Sprint#2
 * Plan:
 * Result:
 
-###Sprint#3
+####Sprint#3
 * Plan:
 * Result:
 
