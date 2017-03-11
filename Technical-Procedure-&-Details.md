@@ -16,3 +16,8 @@ Website Hosting:
 
 ###Hardware
 We are using the [Myo Armband](https://www.myo.com/) made by the [Thalmic Lab](https://www.thalmic.com/). It can detect your hand and arm gesture. 
+
+###Credit
+We looked at a lot of tutorials during our development process.
+[Tutorial Snake Game](http://thecodeplayer.com/walkthrough/html5-game-tutorial-make-a-snake-game-using-html5-canvas-jquery)
+[]()
