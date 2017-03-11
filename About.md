@@ -1,6 +1,5 @@
-#Welcome to MyoSanke game wiki!
-
 #About the game
+MyoSnake is a Javascript Web game that let you play a classic snake game with a [Myo Armband](myo.com)
 
 #About us
 We are four grade 4 high school students in Upper Canada College, Toronto, Canada.
