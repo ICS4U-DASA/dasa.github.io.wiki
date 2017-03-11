@@ -1,0 +1,8 @@
+##IndividualReflection
+
+###Simon Guo - Project Manager/Scrum master, Chief Back-End Developer
+###Andy Craig - Chief Front-End Developer
+###Douglas Byers - Back-End Developer, User Experience Designer
+###Alexander Hwang - UI/UX Designer, Project Tester
+
+###Key Takeaways
