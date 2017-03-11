@@ -19,5 +19,5 @@ We are using the [Myo Armband](https://www.myo.com/) made by the [Thalmic Lab](h
 
 ###Credit
 We looked at a lot of tutorials during our development process.
-[Tutorial Snake Game](http://thecodeplayer.com/walkthrough/html5-game-tutorial-make-a-snake-game-using-html5-canvas-jquery)
-[]()
+* [Tutorial Snake Game](http://thecodeplayer.com/walkthrough/html5-game-tutorial-make-a-snake-game-using-html5-canvas-jquery)
+* []()
