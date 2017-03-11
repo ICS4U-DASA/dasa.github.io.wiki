@@ -5,4 +5,4 @@ MyoSnake is a Javascript Web game that let you play a classic snake game with a 
 We are four Grade 10 high school students in Upper Canada College, Toronto, Canada.
 This is a project for our computer science and information technology class (ICS4U).
 ![Team Photo](https://s22.postimg.org/pp0r3ok4h/DSCF6610.jpg)
-(From Left to Right: [Douglas Byers](), [Andy Craig](), [Simon Zirui Guo](http://simonguo.tech), [Alexander Hwang]())
+(From Left to Right: [Douglas Byers](), [Andy Craig](http://andycraig.tech), [Simon Zirui Guo](http://simonguo.tech), [Alexander Hwang]())
