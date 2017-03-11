@@ -45,6 +45,7 @@ Result:
 * a Snake that moves based on Arrow Keys Input is created
 * Myo Armband initialized
 * Project Hosted on GitHub pages under a customized domain
+
 Progress: 100%
 
 ####Sprint#2
@@ -58,6 +59,7 @@ Plan:
 * design game and team logo 
 Result:
 * Snake dies while hits itself 
+
 Progress: 30%
 
 ####Sprint#3
@@ -71,6 +73,7 @@ Plan:
 * Food and snake graphics
 * Snake becomes faster over time
 Result:
+
 Progress: 0%
 
 ####Sprint#4
@@ -79,6 +82,7 @@ Plan:
 * User can choose to input through keyboard or Myo
 * share users' highest score on social media
 Result:
+
 Progress: 0%
 
 ###Burndown Chart
