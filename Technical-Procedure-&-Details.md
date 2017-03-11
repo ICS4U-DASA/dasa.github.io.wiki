@@ -1,12 +1,12 @@
 ###Front-End
 Framework used:
 * Bootstrap
-* Font Awesome
-
+* Font Awesome 4.7
 
 ###Back-End
 Framework used:
-* Jquery
+* Jquery 3.1.1
+
 Website Hosting:
 * Github Pages
 * Namecheap
