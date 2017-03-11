@@ -20,14 +20,16 @@ We brainstormed some ideas on a game designed for children. Since we cannot find
 ###Product Backlog
 Based on the user stories, we decide to make a game that fits users' demand and more interactive.
 List of Features:
-* A snake moves based on user inputs, can grow longer when it eats food
+* A snake moves based on user inputs
+* A snake can grow longer when it eats food
 * Snake dies while hits itself 
 * Snake dies while hits the border
 * Controlled by Arrow Keys
-* Controlled by Myo Armband (Users' gestrues)
+* Controlled by Myo Armband (Users' gestures)
 * Colorful & Friendly UI
 * Show score
-* Pleasent background music and sound effects
+* Pleasent background music 
+* Sound effects
 * Clear instructions
 * Multi-platform & Mobile friendly
 
