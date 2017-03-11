@@ -31,14 +31,14 @@ List of Features:
 
 ###Sprint Backlog
 ####Sprint#1 (2017.3.8 - 2017.3.10)
-Plan:
+**Plan:**
 * Set up Github Organization & Repo
 * Set up HTML, CSS framework
 * Import all libraries needed
 * Create a Snake that moves based on Arrow Keys Input
 * Set up Myo Armband
 * Host the project on GitHub pages
-Result:
+**Result:**
 * Github Organization & Repo Created
 * HTML, CSS framework set up
 * All libraries imported
@@ -46,10 +46,10 @@ Result:
 * Myo Armband initialized
 * Project Hosted on GitHub pages under a customized domain
 
-Progress: 100%
+**Progress: 100%**
 
 ####Sprint#2
-Plan:
+**Plan:**
 * Snake dies while hits itself 
 * Snake dies while hits the border
 * Looping background music controlled by a button
@@ -57,13 +57,13 @@ Plan:
 * Real time score
 * Read Myo Input
 * design game and team logo 
-Result:
+**Result:**
 * Snake dies while hits itself 
 
-Progress: 30%
+**Progress: 30%**
 
 ####Sprint#3
-Plan:
+**Plan:**
 * Add instruction window
 * Add sound effect
 * Add users' highest score 
@@ -72,17 +72,17 @@ Plan:
 * Myo control snake direction
 * Food and snake graphics
 * Snake becomes faster over time
-Result:
+**Result:**
 
-Progress: 0%
+**Progress: 0%**
 
 ####Sprint#4
-Plan:
+**Plan:**
 * Real-time Myo control
 * User can choose to input through keyboard or Myo
 * share users' highest score on social media
-Result:
+**Result:**
 
-Progress: 0%
+**Progress: 0%**
 
 ###Burndown Chart
