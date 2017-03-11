@@ -8,3 +8,5 @@
 
 [![Sprint Planning Meeting](https://s14.postimg.org/59svtw5m9/agilestickies.jpg)](https://postimg.org/image/71luosoz1/)
 (We are using sticky notes to brainstorm ideas at our sprint planning meeting, picture credit to [@markhoel](https://github.com/markhoel))
+
+###Burndown Chart
