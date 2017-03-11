@@ -18,6 +18,16 @@ We brainstormed some ideas on a game designed for children. Since we cannot find
 * User Story #3: As I am a 10-year-old, I want to play something cool and interactive, so that I will have a lot of fun. 
 
 ###Product Backlog
+Based on the user stories, we decide to make a game that fits users' demand and more interactive.
+List of Features:
+* A snake moves based on user inputs, can grow longer when it eats food
+* Snake dies while hit itself or hit the border
+* Controlled by Arrow Keys and Myo Armband (Users' gestrues)
+* Colorful & Friendly UI
+* Show score
+* Pleasent background music and sound effects
+* Clear instructions
+* Multi-platform & Mobile friendly
 
 ###Sprint Backlog
 ####Sprint#1
