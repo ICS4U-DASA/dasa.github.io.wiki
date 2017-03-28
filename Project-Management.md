@@ -42,6 +42,7 @@ List of Features:
 * Create a Snake that moves based on Arrow Keys Input ✓
 * Set up Myo Armband ✓
 * Host the project on GitHub pages ✓
+
 **Result:**
 * Github Organization & Repo Created
 * HTML, CSS framework set up
@@ -61,6 +62,7 @@ List of Features:
 * Real time score ✓
 * Read Myo Input
 * design game and team logo   ✓
+
 **Result:**
 * Snake dies while hits itself 
 
@@ -76,6 +78,7 @@ List of Features:
 * Myo control snake direction
 * Food and snake graphics
 * Snake becomes faster over time
+
 **Result:**
 
 **Progress: 0%**
@@ -85,6 +88,7 @@ List of Features:
 * Real-time Myo control
 * User can choose to input through keyboard or Myo
 * share users' highest score on social media
+
 **Result:**
 
 **Progress: 0%**
