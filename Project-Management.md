@@ -57,10 +57,10 @@ List of Features:
 **Plan:**
 * Snake dies while hits itself  ✓
 * Snake dies while hits the border
-* Looping background music controlled by a button
+* Looping background music controlled by a button ✓
 * Nice Navbar and footer ✓
 * Real time score ✓
-* Read Myo Input
+* Read Myo Input ✓
 * design game and team logo   ✓
 
 **Result:**
