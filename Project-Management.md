@@ -36,12 +36,12 @@ List of Features:
 ###Sprint Backlog
 ####Sprint#1 (2017.3.8 - 2017.3.10)
 **Plan:**
-* Set up Github Organization & Repo
-* Set up HTML, CSS framework
-* Import all libraries needed
-* Create a Snake that moves based on Arrow Keys Input
-* Set up Myo Armband
-* Host the project on GitHub pages
+* Set up Github Organization & Repo ✓
+* Set up HTML, CSS framework ✓
+* Import all libraries needed ✓
+* Create a Snake that moves based on Arrow Keys Input ✓
+* Set up Myo Armband ✓
+* Host the project on GitHub pages ✓
 **Result:**
 * Github Organization & Repo Created
 * HTML, CSS framework set up
@@ -54,13 +54,13 @@ List of Features:
 
 ####Sprint#2
 **Plan:**
-* Snake dies while hits itself 
+* Snake dies while hits itself  ✓
 * Snake dies while hits the border
 * Looping background music controlled by a button
-* Nice Navbar and footer
-* Real time score
+* Nice Navbar and footer ✓
+* Real time score ✓
 * Read Myo Input
-* design game and team logo 
+* design game and team logo   ✓
 **Result:**
 * Snake dies while hits itself 
 
