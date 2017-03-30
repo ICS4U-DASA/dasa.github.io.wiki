@@ -1,12 +1,8 @@
 ### Front-End
-The front end is made with HTML5 and CSS3.
+The front end is made with HTML5, CSS3, Javascript.
 Framework used:
 * Bootstrap.css
 * Font Awesome 4.7
-
-### Back-End
-We use Javascript to code the snake game.
-Framework used:
 * Jquery 3.1.1
 * Bootstrap.js
 
