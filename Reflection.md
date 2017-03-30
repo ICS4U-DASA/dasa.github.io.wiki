@@ -4,7 +4,7 @@
 I learned about project management and played around with Javascript. Project management is really hard, you need to assign the right amount of workload to different team member, and communicate with your teammates frequently. For most of the time, my team members finish the task I assigned on time, but sometimes I have to check the quality and change it myself. Over time, we become more and more collaborative and we are able to finish most of the sprints and features.
 
 ### Andy Craig - Chief Front-End Developer
-I learned about Bootstrap, Font awesome, and Javascript Functions.
+This project was an eye opener for me since this was the first time I have ever experienced such a strong team development process. I have only had little exposure to front end development when creating my website, but now I feel way more confident in my skills and I am hoping to be able to use them more. I felt like we packed the most work we could into such a time period but I definitely think that we could have done more if we had more time. I experienced new aspects of we development like FontsAwesome and JQuery and have profounded my bases in CSS/HTML. 
 
 ### Douglas Byers - Back-End Developer, User Experience Designer
 I learned about Bootstrap and Javascript Functions.
