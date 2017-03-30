@@ -34,7 +34,7 @@ List of Features:
 * Multi-platform & Mobile friendly
 
 ### Sprint Backlog
-#### Sprint#1 (2017.3.8 - 2017.3.10)
+#### Sprint#1
 **Plan:**
 * Set up Github Organization & Repo ✓
 * Set up HTML, CSS framework ✓
@@ -80,3 +80,5 @@ List of Features:
 **Progress: 34%**
 
 ### Burndown Chart
+We use burndown chart to track progress and encourage ourselves
+[![Snip20170329_44.png](https://s30.postimg.org/9qpgy6hg1/Snip20170329_44.png)](https://postimg.org/image/916oltgwd/)
