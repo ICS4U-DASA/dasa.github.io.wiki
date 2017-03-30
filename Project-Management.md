@@ -34,7 +34,7 @@ List of Features:
 * Multi-platform & Mobile friendly
 
 ### Sprint Backlog
-####Sprint#1 (2017.3.8 - 2017.3.10)
+#### Sprint#1 (2017.3.8 - 2017.3.10)
 **Plan:**
 * Set up Github Organization & Repo ✓
 * Set up HTML, CSS framework ✓
