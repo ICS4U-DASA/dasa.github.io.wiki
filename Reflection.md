@@ -1,4 +1,4 @@
-## IndividualReflection
+### Individual Reflections:
 
 ### Simon Guo - Project Manager/Scrum master, Chief Back-End Developer
 
