@@ -55,7 +55,7 @@ List of Features:
 * Read Myo Input ✓
 * design game and team logo   ✓
 
-**Progress: 30%**
+**Progress: 100%**
 
 #### Sprint#3
 **Plan:**
@@ -64,19 +64,19 @@ List of Features:
 * Add users' highest score 
 * Add game over screen 
 * Mobile compatible  ✓
-* Myo control snake direction
+* Myo control snake direction ✓
 * Food and snake graphics  ✓
-* Snake becomes faster over time
+* Snake becomes faster over time 
 
-**Progress: 0%**
+**Progress: 62%**
 
 #### Sprint#4
 **Plan:**
-* Real-time Myo control
+* Real-time Myo control ✓
 * User can choose to input through keyboard or Myo  ✓
 * share users' highest score on social media
 
 
-**Progress: 0%**
+**Progress: 34%**
 
 ### Burndown Chart
