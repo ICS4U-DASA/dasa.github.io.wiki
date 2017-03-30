@@ -1,5 +1,6 @@
 ### About the game
 [![unnamed.png](https://s21.postimg.org/3tzgx98on/unnamed.png)](https://postimg.org/image/8fvl5lu7n/)
+
 MyoSnake is a Javascript Web game that let you play a classic snake game with a [Myo Armband](https://www.myo.com/). You can play the game online on [http://myosnake.life](http://myosnake.life).
 
 You can either use traditional direction key to control, or if you have a Myo Armband, you can control the snake via your arm and finger gesture.
