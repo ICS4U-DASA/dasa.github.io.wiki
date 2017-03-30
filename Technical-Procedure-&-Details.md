@@ -13,6 +13,10 @@ Framework used:
 ### Hardware
 We are using the [Myo Armband](https://www.myo.com/) made by the [Thalmic Lab](https://www.thalmic.com/). It can detect your hand and arm gesture. 
 
+### Project Management
+* Git
+* Sticky Notes
+
 ### Credit
 We looked at a lot of tutorials during our development process.
 * [Mr. Hoel's sample game](http://www1.ucc.on.ca/GEO/MrHoel/2015/ics4u/content/javascript/index2.html)
